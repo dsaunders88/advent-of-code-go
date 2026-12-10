@@ -1,6 +1,6 @@
 module github.com/dsaunders88/advent-of-code-2025
 
-go 1.25.0
+go 1.26.1
 
 require (
 	github.com/stretchr/testify v1.11.1

@@ -10,13 +10,13 @@ import (
 	"github.com/dsaunders88/advent-of-code-2025/utils/data"
 )
 
-const INPUT_FILE string = "days/{{.Name}}/input-test.txt"
+const INPUT_FILE string = "{{ .Year }}/{{ .Name }}/input-test.txt"
 
 func main() {
-	fmt.Println("  ˳")
-	fmt.Println("  ** ---------------------")
-	fmt.Println(" / °\\ Day {{.Name}} Solutions ~~")
-	fmt.Println("/° ・\\ -------------------")
+	fmt.Println("  **")
+	fmt.Println("  /\\ --------------------------")
+	fmt.Println(" / °\\ {{ .Year }}: Day {{ .Name }} Solutions ~~")
+	fmt.Println("/° ・\\ ------------------------")
 
 	var total1, total2 int
 
