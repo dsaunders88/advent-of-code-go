@@ -19,8 +19,8 @@ type Crate struct {
 }
 
 func main() {
-	fmt.Println("  ˳")
-	fmt.Println("  ** --------------------------")
+	fmt.Println("  **")
+	fmt.Println("  /\\ --------------------------")
 	fmt.Println(" / °\\ 2026: Day 01 Solutions ~~")
 	fmt.Println("/° ・\\ ------------------------")
 
